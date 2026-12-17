@@ -1,5 +1,10 @@
 # Bayou Realty Desk: AI Lead-to-Close Demo
 
+## Live demo
+
+https://upwork-demo-w1249-ai-software-engin.vercel.app
+
+
 A 5-minute, no-login walkthrough of three real-estate SaaS pillars, run on synthetic data for a
 fictional New Orleans brokerage (3 agents, 8 leads, 1 deal in escrow):
 
